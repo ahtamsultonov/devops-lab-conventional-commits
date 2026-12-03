@@ -30,8 +30,8 @@ INFO  yes: a feature and a fix give 1.1.0
 INFO  yes: a BREAKING CHANGE footer gives 2.0.0
 INFO  yes: only docs and chore commits give 1.0.0 (no release needed)
 == Cleaning up the history ==
-FAIL  branch 'cleaned' exists in the sandbox
-PASS  every commit on cleaned since v1.2.0 passes your hook
-FAIL  cleaned has the same number of commits as main (you reworded, not dropped)
+PASS  branch 'cleaned' exists in the sandbox
+FAIL  every commit on cleaned since v1.2.0 passes your hook
+PASS  cleaned has the same number of commits as main (you reworded, not dropped)
 
-3 check(s) failed, 22 passed
+2 check(s) failed, 23 passed
